@@ -10,12 +10,25 @@ A Windows desktop app (C# WinForms, .NET Framework 4.7.2, MongoDB) that helps st
 
 ## Contents
 
-1. [How it works](#how-it-works)
-2. [Demo logins](#demo-logins)
-3. [How to run it](#how-to-run-it)
-4. [A quick test](#a-quick-test)
-5. [Features](#features)
-6. [Project structure](#project-structure)
+1. [Screenshots](#screenshots)
+2. [How it works](#how-it-works)
+3. [Demo logins](#demo-logins)
+4. [How to run it](#how-to-run-it)
+5. [A quick test](#a-quick-test)
+6. [Features](#features)
+7. [Project structure](#project-structure)
+
+---
+
+## Screenshots
+
+| Log in | Student dashboard |
+|---|---|
+| ![Login page with links to office hours, contacts and the help assistant](docs/screenshots/login.png) | ![Student dashboard with the SOS button and quick-action tiles](docs/screenshots/student-dashboard.png) |
+| Log in with a student or staff number; office hours, contacts and the help assistant are available before logging in. | The student's home: a large SOS button and tiles for reporting, tracking, messages, alerts and help. |
+| **Reporting** | **Messages** |
+| ![Report form: choose a safety incident or a student issue](docs/screenshots/report-form.png) | ![A student's conversation about their report](docs/screenshots/messages.png) |
+| Three-step report: first choose a safety incident (goes to the university units) or a student issue (goes to the SRC). | Students talk to whoever is handling their report; each conversation shows the department. |
 
 ---
 
